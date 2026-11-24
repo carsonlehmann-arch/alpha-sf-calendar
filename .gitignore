@@ -1,0 +1,11 @@
+.env*
+.vercel
+node_modules
+.next
+.DS_Store
+*passcode*
+.deploy-password
+.cron-secret
+.arcade-creds
+.claude/settings.local.json
+context/personal/
